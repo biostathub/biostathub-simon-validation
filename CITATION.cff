@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+title: "BioStatHub Simon Two-Stage Validation"
+message: "If you use this validation suite, please cite it and the Simon 1989 paper."
+type: software
+authors:
+  - family-names: Mwang
+    given-names: ZC
+    affiliation: BioStatHub
+version: 0.1.0
+date-released: 2026-08-04
+repository-code: https://github.com/biostathub/biostathub-simon-validation
+url: https://biostathub.io/paper-verification
+license: MIT
+references:
+  - type: article
+    authors:
+      - family-names: Simon
+        given-names: Richard
+    title: "Optimal two-stage designs for phase II clinical trials"
+    journal: "Controlled Clinical Trials"
+    year: 1989
+    volume: 10
+    issue: 1
+    pages: 1-10

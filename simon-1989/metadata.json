@@ -1,0 +1,11 @@
+{
+  "validation_suite_version": "0.1.0",
+  "source": "Simon R. Optimal two-stage designs for phase II clinical trials. Controlled Clinical Trials. 1989;10(1):1-10.",
+  "published_cases": 51,
+  "design_comparisons": 102,
+  "biostathub_snapshot_date": "2026-08-04",
+  "biostathub_calculator_version": "private-calculator-build",
+  "reference_values": "Transcribed published design parameters and rounded EN/PET values",
+  "en_tolerance": 0.05,
+  "pet_tolerance": 0.005
+}

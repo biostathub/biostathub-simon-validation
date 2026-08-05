@@ -1,0 +1,9 @@
+{
+  "validation_suite_version": "0.1.0",
+  "cases": 300,
+  "endpoint_designs": 600,
+  "source_snapshot": "r-verification.json",
+  "source": "clinfun::ph2simon",
+  "biostathub_snapshot_date": "2026-08-04",
+  "biostathub_calculator_version": "private-calculator-build"
+}

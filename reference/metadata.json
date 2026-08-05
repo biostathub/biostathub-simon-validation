@@ -1,0 +1,8 @@
+{
+  "validation_suite_version": "0.1.0",
+  "generated_at_utc": "2026-08-05T14:00:00Z",
+  "r_version": "R version 4.4.3 (2025-02-28 ucrt)",
+  "clinfun_version": "1.1.5",
+  "cases": 300,
+  "source": "clinfun::ph2simon"
+}

@@ -1,0 +1,11 @@
+case_id,design_type,r1,n1,r,n,en_p0,pet_p0,source,recorded_at,calculator_version
+table1-01,Optimal,,,,,,,biostathub,,
+table1-01,Minimax,,,,,,,biostathub,,
+table1-05,Optimal,,,,,,,biostathub,,
+table1-05,Minimax,,,,,,,biostathub,,
+table1-08,Optimal,,,,,,,biostathub,,
+table1-08,Minimax,,,,,,,biostathub,,
+table2-05,Optimal,,,,,,,biostathub,,
+table2-05,Minimax,,,,,,,biostathub,,
+table2-08,Optimal,,,,,,,biostathub,,
+table2-08,Minimax,,,,,,,biostathub,,
